@@ -1,0 +1,17 @@
+{
+  "name": "tipjar",
+  "version": "1.0.0",
+  "description": "Discord bot that sends Sepolia testnet tips through the 1Claw Intents API with server-side guardrails.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
